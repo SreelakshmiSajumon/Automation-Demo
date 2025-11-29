@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER/org.eclipse.jdt.internal.debug.ui.launcher.StandardVMType/JavaSE-21">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="src" path="src"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/auto-service-annotations-1.1.1.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/auto-service-annotations-1.1.1-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/byte-buddy-1.17.7.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/byte-buddy-1.17.7-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/commons-exec-1.5.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/commons-exec-1.5.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/error_prone_annotations-2.41.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/error_prone_annotations-2.41.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/failureaccess-1.0.3.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/failureaccess-1.0.3-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/guava-33.5.0-jre.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/guava-33.5.0-jre-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/j2objc-annotations-3.1.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/j2objc-annotations-3.1-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/jspecify-1.0.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/jspecify-1.0.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-api-1.54.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-api-1.54.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-common-1.54.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-common-1.54.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-context-1.54.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-context-1.54.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-exporter-logging-1.54.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-exporter-logging-1.54.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-sdk-1.54.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-sdk-1.54.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-sdk-common-1.54.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-sdk-common-1.54.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-sdk-extension-autoconfigure-1.54.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-sdk-extension-autoconfigure-1.54.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-sdk-extension-autoconfigure-spi-1.54.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-sdk-extension-autoconfigure-spi-1.54.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-sdk-logs-1.54.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-sdk-logs-1.54.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-sdk-metrics-1.54.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-sdk-metrics-1.54.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-sdk-trace-1.54.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/opentelemetry-sdk-trace-1.54.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-api-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-api-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-chrome-driver-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-chrome-driver-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-chromium-driver-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-chromium-driver-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-devtools-v138-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-devtools-v138-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-devtools-v139-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-devtools-v139-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-devtools-v140-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-devtools-v140-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-edge-driver-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-edge-driver-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-firefox-driver-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-firefox-driver-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-http-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-http-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-ie-driver-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-ie-driver-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-java-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-java-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-json-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-json-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-manager-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-manager-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-os-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-os-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-remote-driver-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-remote-driver-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-safari-driver-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-safari-driver-4.36.0-sources.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-support-4.36.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/SELENIUM LIBRARIES/selenium-support-4.36.0-sources.jar"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.junit.JUNIT_CONTAINER/5"/>
+	<classpathentry kind="con" path="org.testng.TESTNG_CONTAINER"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/poi-5.2.3.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/poi-examples-5.2.3.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/poi-excelant-5.2.3.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/poi-javadoc-5.2.3.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/poi-ooxml-5.2.3.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/poi-ooxml-full-5.2.3.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/poi-ooxml-lite-5.2.3.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/poi-scratchpad-5.2.3.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/lib/commons-codec-1.15.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/lib/commons-collections4-4.4.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/lib/commons-io-2.11.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/lib/commons-math3-3.6.1.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/lib/log4j-api-2.18.0.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/lib/SparseBitSet-1.2.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/ooxml-lib/commons-compress-1.21.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/ooxml-lib/commons-logging-1.2.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/ooxml-lib/curvesapi-1.07.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/ooxml-lib/jakarta.activation-2.0.1.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/ooxml-lib/jakarta.xml.bind-api-3.0.1.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/ooxml-lib/slf4j-api-1.7.36.jar"/>
+	<classpathentry kind="lib" path="F:/SOFTWARE TESTING/Apache poi/poi-bin-5.2.3/ooxml-lib/xmlbeans-5.1.1.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
